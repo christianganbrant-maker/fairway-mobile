@@ -1,0 +1,22 @@
+{
+  "generatedOn": "2026-12-17",
+  "tool": "Built-in image_gen.imagegen",
+  "previousMaterialsUsed": false,
+  "promptTemplate": "Create one square 1024x1024 seamlessly tileable premium photorealistic game environment material texture: {subject}. Consistent overhead orthographic scale across entire image. Commercial golf course digital aerial guide quality, natural Swedish summer color grading, no oversaturation, no artificial plastic look. Texture fills every pixel edge to edge. Opposite borders must tile seamlessly without visible seams, avoid recognizable repeated motifs. Diffuse neutral daylight with subtle micro shading only. No perspective, vignette, text, frame, course layout, paths, boundaries, buildings, balls, people or geographical features. This asset is only a surface material; exact geographical shapes are supplied and clipped by software.",
+  "processing": "Format conversion and resize to 512×512 WebP, quality 90. No geography was supplied to generation.",
+  "prompts": [
+    {
+      "name": "fairway",
+      "subject": "densely packed immaculately clipped fine golf fairway grass, muted natural sage olive green with extremely subtle organic variation, tiny individual blades, no stripes"
+    },
+    {
+      "name": "water",
+      "subject": "still deep teal freshwater pond viewed exactly straight down, subtle tiny natural wind ripples and diffuse blue green sky reflections, no visible bottom, no shoreline or objects"
+    },
+    {
+      "name": "forest",
+      "subject": "dense contiguous deciduous tree crown canopy viewed vertically from high above, overlapping irregular small oak and birch crowns, natural muted diverse forest greens, subtle soft sunlight upper left and soft occlusion between leaves, no gaps exposing terrain, no trunks or objects"
+    }
+  ],
+  "bunkerPrompt": "One square seamless tileable premium photorealistic golf bunker sand albedo texture, uniform pale ivory buff fine sand covering entire image edge to edge, very fine mineral grains and almost imperceptible irregular wind brushed raking marks. Straight down orthographic view, neutral diffuse daylight, consistent scale. No edges, shore, grass, rocks, objects, footprints, text, frame, vignette or perspective. Low contrast realistic natural Swedish golf course sand. Opposite edges must tile seamlessly. A material only, never a golf course layout."
+}
